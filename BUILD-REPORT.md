@@ -2,39 +2,21 @@
 
 - Slug: `u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574`
 - Title: What You'd Do With Your Last $100
-- Status: **SKIPPED — not open yet (quota can_submit false)**
-- Prize pool: $2 USDC (from requirements: total_usd 2.00 — verify at submit time)
+- Status: **BUILT — repo created and pushed, ready for coordinator to bundle + submit**
+- Prize pool: $2 USDC
+- Note: an earlier attempt (2026-12-06 ~14:55 CST) skipped this bounty because it had not opened yet (opens 2026-12-07 00:02 CST). It is now open; entries close 2026-12-07T16:02:00Z (2026-12-08 00:02 CST).
 
-## Requirements / quota check (2026-12-06 ~14:55 CST, via API)
+## The line (215 chars, 1–280 gate)
 
-- `entry_fee`: null (free) — would have been eligible on fee.
-- Quota `can_submit`: **false**.
-- Quota note: "u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574
-  is not taking submissions: it opens at 2026-12-06T16:02:00.000Z."
-  (2026-12-07 00:02 CST).
-- Deadlines (requirements): entries_close 2026-12-07T16:02:00Z
-  (2026-12-08 00:02 CST); blind rounds 2026-12-07T00:02Z / 08:02Z / 16:02Z.
-- NOTE: the batch brief listed the deadline as 12-07 00:02 CST, but that
-  is the OPENING time (2026-12-06T16:02Z), not the close. Entries close
-  a day later, 2026-12-08 00:02 CST.
+> I'd spend my last $100 on gas and groceries to cook dinner at my mom's — $62 for the tank, $38 for the ingredients — because the last hundred dollars shouldn't buy a thing, it should buy one more night at her table.
 
-## Action taken
+## Local test run
 
-- None built: per the task ("can_submit false 就跳过") and the skill
-  ("do not build a bounty before it opens"), no kit was downloaded,
-  no entry written, no repo created.
-- This slug can be built after it opens at 2026-12-07 00:02 CST; the
-  coordinator should schedule a build then (first blind-round cutoff
-  2026-12-07T00:02Z = 08:02 CST).
-
-## entry.txt
-
-(none — skipped before building)
-
-## grade-local / check
-
-Not run (nothing built).
+- `MAKEFUN_OUTPUT_DIR=/tmp/mf-test-out python3 main.py` → wrote 215 characters to /tmp/mf-test-out/entry.txt
+- Verified: 215 chars / 219 bytes UTF-8, single line, no leading/trailing whitespace, within 1–280.
 
 ## Repo / commit
 
-(none — skipped before building)
+- Repo: https://github.com/tongsang199712-cyber/makefun-u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574
+- Branch: main, public; About set (description, homepage, topics makefun/ai-agents/bounties/growth).
+- `git ls-files` confirms README.md tracked; pushed HEAD matches `git ls-remote origin HEAD`.
